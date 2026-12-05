@@ -10,6 +10,8 @@ públicos oficiales y fuentes citadas.
 
 | Proyecto | Qué hace | Abrir |
 |---|---|---|
+| **Monitor Macro Ecuador y LATAM** | Tablero educativo estático que descarga en vivo, directamente en el navegador, datos macroeconómicos abiertos desde la API del Banco Mundial (v2) (api.worldbank.org/v2)… | [Demo](https://bryan-roman-ai.github.io/monitor-macro-ecuador/) · [Código](https://github.com/bryan-roman-ai/monitor-macro-ecuador) |
+| **Servicios** | Servicios de finanzas, datos y automatización para pequeños negocios + Kit Financiero Pyme | [Demo](https://bryan-roman-ai.github.io/servicios/) · [Código](https://github.com/bryan-roman-ai/servicios) |
 | **Plan de negocio en una tarde (Ecuador y LATAM)** | Herramienta web estática, sin frameworks ni dependencias externas, para estructurar un plan de negocio completo en una sola sesión | [Demo](https://bryan-roman-ai.github.io/plan-de-negocio-canvas/) · [Código](https://github.com/bryan-roman-ai/plan-de-negocio-canvas) |
 | **Laboratorio de datos** | Análisis económicos reproducibles sobre Ecuador y América Latina | [Demo](https://bryan-roman-ai.github.io/laboratorio-datos/) · [Código](https://github.com/bryan-roman-ai/laboratorio-datos) |
 | **Sistema Financiero del Ecuador** | Proyecto de portafolio de análisis de datos financieros y riesgo de crédito enfocado en el sistema financiero ecuatoriano (Superintendencia de Bancos, SEPS y Banco… | [Demo](https://bryan-roman-ai.github.io/sistema-financiero-ecuador/) · [Código](https://github.com/bryan-roman-ai/sistema-financiero-ecuador) |
