@@ -10,6 +10,7 @@ públicos oficiales y fuentes citadas.
 
 | Proyecto | Qué hace | Abrir |
 |---|---|---|
+| **Tu ahorro vs. la inflación (Ecuador, LATAM y EE. UU.)** | Simulador educativo estático (HTML, CSS y JavaScript puro, sin frameworks ni dependencias) que muestra la diferencia entre el valor nominal acumulado de un ahorro con… | [Demo](https://bryan-roman-ai.github.io/interes-compuesto-inflacion/) · [Código](https://github.com/bryan-roman-ai/interes-compuesto-inflacion) |
 | **¿Cuánto me puedo endeudar?** | Sitio web estático en español (HTML, CSS y JavaScript puro — sin frameworks, sin CDN y sin dependencias externas) para estimar de forma transparente la capacidad de… | [Demo](https://bryan-roman-ai.github.io/capacidad-de-pago/) · [Código](https://github.com/bryan-roman-ai/capacidad-de-pago) |
 | **Monitor Macro Ecuador y LATAM** | Tablero educativo estático que descarga en vivo, directamente en el navegador, datos macroeconómicos abiertos desde la API del Banco Mundial (v2) (api.worldbank.org/v2)… | [Demo](https://bryan-roman-ai.github.io/monitor-macro-ecuador/) · [Código](https://github.com/bryan-roman-ai/monitor-macro-ecuador) |
 | **Servicios** | Servicios de finanzas, datos y automatización para pequeños negocios + Kit Financiero Pyme | [Demo](https://bryan-roman-ai.github.io/servicios/) · [Código](https://github.com/bryan-roman-ai/servicios) |
