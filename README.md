@@ -10,6 +10,7 @@ públicos oficiales y fuentes citadas.
 
 | Proyecto | Qué hace | Abrir |
 |---|---|---|
+| **Radar de Papers en Finanzas** | Aplicación web estática (HTML, CSS y JavaScript puro, sin frameworks, sin CDN y sin dependencias) que lee un archivo data/feed.json y presenta hallazgos técnicos y… | [Demo](https://bryan-roman-ai.github.io/radar-papers-finanzas/) · [Código](https://github.com/bryan-roman-ai/radar-papers-finanzas) |
 | **Tu ahorro vs. la inflación (Ecuador, LATAM y EE. UU.)** | Simulador educativo estático (HTML, CSS y JavaScript puro, sin frameworks ni dependencias) que muestra la diferencia entre el valor nominal acumulado de un ahorro con… | [Demo](https://bryan-roman-ai.github.io/interes-compuesto-inflacion/) · [Código](https://github.com/bryan-roman-ai/interes-compuesto-inflacion) |
 | **¿Cuánto me puedo endeudar?** | Sitio web estático en español (HTML, CSS y JavaScript puro — sin frameworks, sin CDN y sin dependencias externas) para estimar de forma transparente la capacidad de… | [Demo](https://bryan-roman-ai.github.io/capacidad-de-pago/) · [Código](https://github.com/bryan-roman-ai/capacidad-de-pago) |
 | **Monitor Macro Ecuador y LATAM** | Tablero educativo estático que descarga en vivo, directamente en el navegador, datos macroeconómicos abiertos desde la API del Banco Mundial (v2) (api.worldbank.org/v2)… | [Demo](https://bryan-roman-ai.github.io/monitor-macro-ecuador/) · [Código](https://github.com/bryan-roman-ai/monitor-macro-ecuador) |
